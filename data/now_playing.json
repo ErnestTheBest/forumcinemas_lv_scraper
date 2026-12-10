@@ -1,59 +1,47 @@
 [
   {
+    "title": "Hexed",
+    "url": "https://www.forumcinemas.lv/eng/event/304979/title/hexed/"
+  },
+  {
     "title": "Santa's Workshop",
     "url": "https://www.forumcinemas.lv/eng/event/304998/title/santas_workshop/"
   },
   {
-    "title": "Wild Horse Nine",
-    "url": "https://www.forumcinemas.lv/eng/event/304971/title/wild_horse_nine/"
-  },
-  {
-    "title": "Paw Patrol: The Dino Movie",
-    "url": "https://www.forumcinemas.lv/eng/event/304685/title/paw_patrol_the_dino_movie/"
-  },
-  {
-    "title": "Rally from Paris to the Pyramids",
-    "url": "https://www.forumcinemas.lv/eng/event/304977/title/rally_from_paris_to_the_pyramids/"
-  },
-  {
-    "title": "The Hunger Games: Sunrise on the Reaping",
-    "url": "https://www.forumcinemas.lv/eng/event/304619/title/the_hunger_games_sunrise_on_the_reaping/"
-  },
-  {
-    "title": "Above the Below",
-    "url": "https://www.forumcinemas.lv/eng/event/305004/title/above_the_below/"
-  },
-  {
-    "title": "Ulya",
-    "url": "https://www.forumcinemas.lv/eng/event/304848/title/ulya/"
-  },
-  {
-    "title": "Clayface",
-    "url": "https://www.forumcinemas.lv/eng/event/304783/title/clayface/"
-  },
-  {
-    "title": "Hexed",
-    "url": "https://www.forumcinemas.lv/eng/event/304979/title/hexed/"
+    "title": "Resident Evil",
+    "url": "https://www.forumcinemas.lv/eng/event/304887/title/resident_evil/"
   },
   {
     "title": "The Cat in the Hat",
     "url": "https://www.forumcinemas.lv/eng/event/304689/title/the_cat_in_the_hat/"
   },
   {
+    "title": "Ebenezer",
+    "url": "https://www.forumcinemas.lv/eng/event/304970/title/ebenezer/"
+  },
+  {
+    "title": "Verity",
+    "url": "https://www.forumcinemas.lv/eng/event/304910/title/verity/"
+  },
+  {
     "title": "The Phantom of the Opera",
     "url": "https://www.forumcinemas.lv/eng/event/304981/title/the_phantom_of_the_opera/"
   },
   {
-    "title": "Focker-in-Law",
-    "url": "https://www.forumcinemas.lv/eng/event/304693/title/focker-in-law/"
-  },
-  {
-    "title": "You Can See Everything",
-    "url": "https://www.forumcinemas.lv/eng/event/304993/title/you_can_see_everything/"
+    "title": "Jumprava - The Great Ignition",
+    "url": "https://www.forumcinemas.lv/eng/event/303609/title/jumprava_-_the_great_ignition/"
   },
   {
     "title": "Violent Night 2",
     "url": "https://www.forumcinemas.lv/eng/event/304980/title/violent_night_2/"
+  },
+  {
+    "title": "Ulya",
+    "url": "https://www.forumcinemas.lv/eng/event/304848/title/ulya/"
+  },
+  {
+    "title": "Christopher and the Key of Two Worlds",
+    "url": "https://www.forumcinemas.lv/eng/event/304872/title/christopher_and_the_key_of_two_worlds/"
   },
   {
     "title": "Dark Border",
@@ -64,88 +52,44 @@
     "url": "https://www.forumcinemas.lv/eng/event/304982/title/behemoth/"
   },
   {
-    "title": "Ebenezer",
-    "url": "https://www.forumcinemas.lv/eng/event/304970/title/ebenezer/"
-  },
-  {
-    "title": "How to Rob a Bank",
-    "url": "https://www.forumcinemas.lv/eng/event/304969/title/how_to_rob_a_bank/"
-  },
-  {
-    "title": "Heart of the Beast",
-    "url": "https://www.forumcinemas.lv/eng/event/304880/title/heart_of_the_beast/"
-  },
-  {
-    "title": "Jumprava - The Great Ignition",
-    "url": "https://www.forumcinemas.lv/eng/event/303609/title/jumprava_-_the_great_ignition/"
-  },
-  {
-    "title": "George Michael: The Faith Tour",
-    "url": "https://www.forumcinemas.lv/eng/event/304954/title/george_michael_the_faith_tour/"
-  },
-  {
-    "title": "Good Vibes Only",
-    "url": "https://www.forumcinemas.lv/eng/event/304958/title/good_vibes_only/"
-  },
-  {
-    "title": "Met Opera: Samson et Dalila",
-    "url": "https://www.forumcinemas.lv/eng/event/304838/title/met_opera_samson_et_dalila/"
-  },
-  {
-    "title": "Club kid",
-    "url": "https://www.forumcinemas.lv/eng/event/304990/title/club_kid/"
-  },
-  {
-    "title": "Dune: Part Two (2024)",
-    "url": "https://www.forumcinemas.lv/eng/event/303581/title/dune_part_two_2024/"
-  },
-  {
-    "title": "The Road Never Ends",
-    "url": "https://www.forumcinemas.lv/eng/event/304961/title/the_road_never_ends/"
-  },
-  {
-    "title": "Gremlins (1984)",
-    "url": "https://www.forumcinemas.lv/eng/event/302404/title/gremlins_1984/"
-  },
-  {
-    "title": "Rocky (1976)",
-    "url": "https://www.forumcinemas.lv/eng/event/304989/title/rocky_1976/"
-  },
-  {
-    "title": "Marie Antoinette (2006)",
-    "url": "https://www.forumcinemas.lv/eng/event/300415/title/marie_antoinette_2006/"
-  },
-  {
-    "title": "Wicker",
-    "url": "https://www.forumcinemas.lv/eng/event/304992/title/wicker/"
-  },
-  {
-    "title": "Primetime",
-    "url": "https://www.forumcinemas.lv/eng/event/304917/title/primetime/"
-  },
-  {
-    "title": "Gentle Monster",
-    "url": "https://www.forumcinemas.lv/eng/event/304944/title/gentle_monster/"
-  },
-  {
-    "title": "Resident Evil",
-    "url": "https://www.forumcinemas.lv/eng/event/304887/title/resident_evil/"
-  },
-  {
-    "title": "Verity",
-    "url": "https://www.forumcinemas.lv/eng/event/304910/title/verity/"
-  },
-  {
-    "title": "Christopher and the Key of Two Worlds",
-    "url": "https://www.forumcinemas.lv/eng/event/304872/title/christopher_and_the_key_of_two_worlds/"
+    "title": "You Can See Everything",
+    "url": "https://www.forumcinemas.lv/eng/event/304993/title/you_can_see_everything/"
   },
   {
     "title": "Tiger Martindale's Survival Experts",
     "url": "https://www.forumcinemas.lv/eng/event/304911/title/tiger_martindales_survival_experts/"
   },
   {
+    "title": "Focker-in-Law",
+    "url": "https://www.forumcinemas.lv/eng/event/304693/title/focker-in-law/"
+  },
+  {
+    "title": "Rally from Paris to the Pyramids",
+    "url": "https://www.forumcinemas.lv/eng/event/304977/title/rally_from_paris_to_the_pyramids/"
+  },
+  {
+    "title": "The Hunger Games: Sunrise on the Reaping",
+    "url": "https://www.forumcinemas.lv/eng/event/304619/title/the_hunger_games_sunrise_on_the_reaping/"
+  },
+  {
+    "title": "The Road Never Ends",
+    "url": "https://www.forumcinemas.lv/eng/event/304961/title/the_road_never_ends/"
+  },
+  {
+    "title": "Heart of the Beast",
+    "url": "https://www.forumcinemas.lv/eng/event/304880/title/heart_of_the_beast/"
+  },
+  {
     "title": "I Play Rocky",
     "url": "https://www.forumcinemas.lv/eng/event/304976/title/i_play_rocky/"
+  },
+  {
+    "title": "How to Rob a Bank",
+    "url": "https://www.forumcinemas.lv/eng/event/304969/title/how_to_rob_a_bank/"
+  },
+  {
+    "title": "Club kid",
+    "url": "https://www.forumcinemas.lv/eng/event/304990/title/club_kid/"
   },
   {
     "title": "The Nutcracker | The Royal Ballet",
@@ -156,12 +100,24 @@
     "url": "https://www.forumcinemas.lv/eng/event/303540/title/home_alone_1990/"
   },
   {
+    "title": "Wicker",
+    "url": "https://www.forumcinemas.lv/eng/event/304992/title/wicker/"
+  },
+  {
     "title": "Jingle All the Way: Extended version (1996)",
     "url": "https://www.forumcinemas.lv/eng/event/305007/title/jingle_all_the_way_extended_version_1996/"
   },
   {
+    "title": "Above the Below",
+    "url": "https://www.forumcinemas.lv/eng/event/305004/title/above_the_below/"
+  },
+  {
     "title": "Digger",
     "url": "https://www.forumcinemas.lv/eng/event/304885/title/digger/"
+  },
+  {
+    "title": "Wild Horse Nine",
+    "url": "https://www.forumcinemas.lv/eng/event/304971/title/wild_horse_nine/"
   },
   {
     "title": "Asterix: The Kingdom of Nubia",
@@ -208,6 +164,10 @@
     "url": "https://www.forumcinemas.lv/eng/event/305005/title/cs2_pgl_major_singapore_2026_-_grand_final_live/"
   },
   {
+    "title": "Paw Patrol: The Dino Movie",
+    "url": "https://www.forumcinemas.lv/eng/event/304685/title/paw_patrol_the_dino_movie/"
+  },
+  {
     "title": "Shaun the Sheep: The Beast of Mossy Bottom",
     "url": "https://www.forumcinemas.lv/eng/event/304844/title/shaun_the_sheep_the_beast_of_mossy_bottom/"
   },
@@ -220,12 +180,24 @@
     "url": "https://www.forumcinemas.lv/eng/event/304843/title/forgotten_island/"
   },
   {
+    "title": "Dune: Part Two (2024)",
+    "url": "https://www.forumcinemas.lv/eng/event/303581/title/dune_part_two_2024/"
+  },
+  {
     "title": "Yugly",
     "url": "https://www.forumcinemas.lv/eng/event/304988/title/yugly/"
   },
   {
     "title": "Christmas Huddle (1993)",
     "url": "https://www.forumcinemas.lv/eng/event/305008/title/christmas_huddle_1993/"
+  },
+  {
+    "title": "Gentle Monster",
+    "url": "https://www.forumcinemas.lv/eng/event/304944/title/gentle_monster/"
+  },
+  {
+    "title": "Marie Antoinette (2006)",
+    "url": "https://www.forumcinemas.lv/eng/event/300415/title/marie_antoinette_2006/"
   },
   {
     "title": "The Lighthouse (2019)",
@@ -290,6 +262,10 @@
   {
     "title": "André Rieu’s 2026 Christmas Concert: Let It Snow",
     "url": "https://www.forumcinemas.lv/eng/event/304916/title/andr%C3%A9_rieus_2026_christmas_concert_let_it_snow/"
+  },
+  {
+    "title": "Gremlins (1984)",
+    "url": "https://www.forumcinemas.lv/eng/event/302404/title/gremlins_1984/"
   },
   {
     "title": "Twenty Years of the Met in Cinemas: An Anniversary Celebration",
@@ -378,5 +354,9 @@
   {
     "title": "Romeo and Juliet | The Royal Ballet",
     "url": "https://www.forumcinemas.lv/eng/event/304951/title/romeo_and_juliet_the_royal_ballet/"
+  },
+  {
+    "title": "André Rieu’s 2027 Maastricht Concert",
+    "url": "https://www.forumcinemas.lv/eng/event/305011/title/andr%C3%A9_rieus_2027_maastricht_concert/"
   }
 ]
