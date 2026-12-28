@@ -1,13 +1,5 @@
 [
   {
-    "title": "Avengers: Doomsday",
-    "url": "https://www.forumcinemas.lv/eng/event/304696/title/avengers_doomsday/"
-  },
-  {
-    "title": "Santa's Workshop",
-    "url": "https://www.forumcinemas.lv/eng/event/304998/title/santas_workshop/"
-  },
-  {
     "title": "The Angry Birds Movie 3",
     "url": "https://www.forumcinemas.lv/eng/event/304695/title/the_angry_birds_movie_3/"
   },
@@ -16,28 +8,24 @@
     "url": "https://www.forumcinemas.lv/eng/event/304690/title/jumanji_open_world/"
   },
   {
-    "title": "The Hunger Games: Sunrise on the Reaping",
-    "url": "https://www.forumcinemas.lv/eng/event/304619/title/the_hunger_games_sunrise_on_the_reaping/"
-  },
-  {
-    "title": "Asterix: The Kingdom of Nubia",
-    "url": "https://www.forumcinemas.lv/eng/event/304691/title/asterix_the_kingdom_of_nubia/"
-  },
-  {
-    "title": "Iron Boy",
-    "url": "https://www.forumcinemas.lv/eng/event/304899/title/iron_boy/"
-  },
-  {
-    "title": "The Road Never Ends",
-    "url": "https://www.forumcinemas.lv/eng/event/304961/title/the_road_never_ends/"
-  },
-  {
-    "title": "Ebenezer",
-    "url": "https://www.forumcinemas.lv/eng/event/304970/title/ebenezer/"
+    "title": "Avengers: Doomsday",
+    "url": "https://www.forumcinemas.lv/eng/event/304696/title/avengers_doomsday/"
   },
   {
     "title": "Hexed",
     "url": "https://www.forumcinemas.lv/eng/event/304979/title/hexed/"
+  },
+  {
+    "title": "Dark Border",
+    "url": "https://www.forumcinemas.lv/eng/event/304752/title/dark_border/"
+  },
+  {
+    "title": "Santa's Workshop",
+    "url": "https://www.forumcinemas.lv/eng/event/304998/title/santas_workshop/"
+  },
+  {
+    "title": "Ebenezer",
+    "url": "https://www.forumcinemas.lv/eng/event/304970/title/ebenezer/"
   },
   {
     "title": "Dune: Part Three",
@@ -48,68 +36,56 @@
     "url": "https://www.forumcinemas.lv/eng/event/304693/title/focker-in-law/"
   },
   {
-    "title": "The Cat in the Hat",
-    "url": "https://www.forumcinemas.lv/eng/event/304689/title/the_cat_in_the_hat/"
+    "title": "The Hunger Games: Sunrise on the Reaping",
+    "url": "https://www.forumcinemas.lv/eng/event/304619/title/the_hunger_games_sunrise_on_the_reaping/"
   },
   {
-    "title": "Ulya",
-    "url": "https://www.forumcinemas.lv/eng/event/304848/title/ulya/"
-  },
-  {
-    "title": "Family Quiz",
-    "url": "https://www.forumcinemas.lv/eng/event/305010/title/family_quiz/"
-  },
-  {
-    "title": "Wicker",
-    "url": "https://www.forumcinemas.lv/eng/event/304992/title/wicker/"
-  },
-  {
-    "title": "Jumprava - The Great Ignition",
-    "url": "https://www.forumcinemas.lv/eng/event/303609/title/jumprava_-_the_great_ignition/"
-  },
-  {
-    "title": "Christmas Huddle (1993)",
-    "url": "https://www.forumcinemas.lv/eng/event/305008/title/christmas_huddle_1993/"
-  },
-  {
-    "title": "Labyrinth (1986)",
-    "url": "https://www.forumcinemas.lv/eng/event/304714/title/labyrinth_1986/"
-  },
-  {
-    "title": "The Lighthouse (2019)",
-    "url": "https://www.forumcinemas.lv/eng/event/302853/title/the_lighthouse_2019/"
-  },
-  {
-    "title": "I Play Rocky",
-    "url": "https://www.forumcinemas.lv/eng/event/304976/title/i_play_rocky/"
-  },
-  {
-    "title": "Club kid",
-    "url": "https://www.forumcinemas.lv/eng/event/304990/title/club_kid/"
-  },
-  {
-    "title": "Dark Border",
-    "url": "https://www.forumcinemas.lv/eng/event/304752/title/dark_border/"
-  },
-  {
-    "title": "Die Hard (1988)",
-    "url": "https://www.forumcinemas.lv/eng/event/302939/title/die_hard_1988/"
-  },
-  {
-    "title": "You Can See Everything",
-    "url": "https://www.forumcinemas.lv/eng/event/304993/title/you_can_see_everything/"
-  },
-  {
-    "title": "Wild Horse Nine",
-    "url": "https://www.forumcinemas.lv/eng/event/304971/title/wild_horse_nine/"
+    "title": "Asterix: The Kingdom of Nubia",
+    "url": "https://www.forumcinemas.lv/eng/event/304691/title/asterix_the_kingdom_of_nubia/"
   },
   {
     "title": "Violent Night 2",
     "url": "https://www.forumcinemas.lv/eng/event/304980/title/violent_night_2/"
   },
   {
+    "title": "Ulya",
+    "url": "https://www.forumcinemas.lv/eng/event/304848/title/ulya/"
+  },
+  {
+    "title": "The Cat in the Hat",
+    "url": "https://www.forumcinemas.lv/eng/event/304689/title/the_cat_in_the_hat/"
+  },
+  {
+    "title": "Jumprava - The Great Ignition",
+    "url": "https://www.forumcinemas.lv/eng/event/303609/title/jumprava_-_the_great_ignition/"
+  },
+  {
+    "title": "You Can See Everything",
+    "url": "https://www.forumcinemas.lv/eng/event/304993/title/you_can_see_everything/"
+  },
+  {
+    "title": "Wicker",
+    "url": "https://www.forumcinemas.lv/eng/event/304992/title/wicker/"
+  },
+  {
+    "title": "Club kid",
+    "url": "https://www.forumcinemas.lv/eng/event/304990/title/club_kid/"
+  },
+  {
+    "title": "I Play Rocky",
+    "url": "https://www.forumcinemas.lv/eng/event/304976/title/i_play_rocky/"
+  },
+  {
+    "title": "Wild Horse Nine",
+    "url": "https://www.forumcinemas.lv/eng/event/304971/title/wild_horse_nine/"
+  },
+  {
     "title": "Rally from Paris to the Pyramids",
     "url": "https://www.forumcinemas.lv/eng/event/304977/title/rally_from_paris_to_the_pyramids/"
+  },
+  {
+    "title": "The Road Never Ends",
+    "url": "https://www.forumcinemas.lv/eng/event/304961/title/the_road_never_ends/"
   },
   {
     "title": "BTS WORLD TOUR 'ARIRANG' IN JAKARTA: LIVE VIEWING",
@@ -130,6 +106,10 @@
   {
     "title": "Behemoth!",
     "url": "https://www.forumcinemas.lv/eng/event/304982/title/behemoth/"
+  },
+  {
+    "title": "Family Quiz",
+    "url": "https://www.forumcinemas.lv/eng/event/305010/title/family_quiz/"
   },
   {
     "title": "Minions \u0026 Monsters",
@@ -164,6 +144,10 @@
     "url": "https://www.forumcinemas.lv/eng/event/304685/title/paw_patrol_the_dino_movie/"
   },
   {
+    "title": "Christmas Huddle (1993)",
+    "url": "https://www.forumcinemas.lv/eng/event/305008/title/christmas_huddle_1993/"
+  },
+  {
     "title": "New Year’s Eve Concert with the Berliner Philharmoniker",
     "url": "https://www.forumcinemas.lv/eng/event/304846/title/new_years_eve_concert_with_the_berliner_philharmoniker/"
   },
@@ -174,6 +158,10 @@
   {
     "title": "Cars (2006)",
     "url": "https://www.forumcinemas.lv/eng/event/300334/title/cars_2006/"
+  },
+  {
+    "title": "Die Hard (1988)",
+    "url": "https://www.forumcinemas.lv/eng/event/302939/title/die_hard_1988/"
   },
   {
     "title": "Twenty Years of the Met in Cinemas: An Anniversary Celebration",
@@ -190,6 +178,10 @@
   {
     "title": "WALL-E (2008)",
     "url": "https://www.forumcinemas.lv/eng/event/299838/title/wall-e_2008/"
+  },
+  {
+    "title": "Labyrinth (1986)",
+    "url": "https://www.forumcinemas.lv/eng/event/304714/title/labyrinth_1986/"
   },
   {
     "title": "Ratatouille (2007)",
