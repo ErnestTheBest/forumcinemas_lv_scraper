@@ -1,50 +1,15 @@
 [
   {
-    "title": "Santa's Workshop",
-    "omdbTitle": "Julenissens verksted",
+    "title": "Werwulf",
+    "omdbTitle": "Werwulf",
     "releaseYear": 2026,
-    "genres": "Animation, Comedy, Family",
-    "imdbId": "tt41475646",
-    "imdbUrl": "https://www.imdb.com/title/tt41475646/",
-    "forumcinemasUrl": "https://www.forumcinemas.lv/eng/event/304998/title/santas_workshop/",
-    "apolloKinoUrl": "https://www.apollokino.lv/eng/event/304345/santas_workshop?theatreAreaID=1011#section-shows",
-    "imdbRating": null,
-    "omdbFetchedAt": "2026-12-31T04:00:23.031560208+02:00"
-  },
-  {
-    "title": "Ebenezer",
-    "omdbTitle": "Ebenezer",
-    "releaseYear": 2026,
-    "genres": "Adventure, Comedy, Drama",
-    "imdbId": "tt38773219",
-    "imdbUrl": "https://www.imdb.com/title/tt38773219/",
-    "forumcinemasUrl": "https://www.forumcinemas.lv/eng/event/304970/title/ebenezer/",
-    "apolloKinoUrl": "https://www.apollokino.lv/eng/event/304207/ebenezer?theatreAreaID=1011#section-shows",
-    "imdbRating": 7.2,
-    "omdbFetchedAt": "2026-12-31T04:00:23.550363973+02:00"
-  },
-  {
-    "title": "Dune: Part Three",
-    "omdbTitle": "Dune: Part Three",
-    "releaseYear": 2026,
-    "genres": "Action, Adventure, Drama",
-    "imdbId": "tt31378509",
-    "imdbUrl": "https://www.imdb.com/title/tt31378509/",
-    "forumcinemasUrl": "https://www.forumcinemas.lv/eng/event/304692/title/dune_part_three/",
-    "apolloKinoUrl": "https://www.apollokino.lv/eng/event/304072/dune_part_three?theatreAreaID=1011#section-shows",
-    "imdbRating": 7.9,
-    "omdbFetchedAt": "2026-12-31T04:00:24.150092651+02:00"
-  },
-  {
-    "title": "The Hunger Games: Sunrise on the Reaping",
-    "omdbTitle": "The Hunger Games: Sunrise on the Reaping",
-    "releaseYear": 2026,
-    "genres": "Action, Adventure, Fantasy",
-    "imdbId": "tt32558705",
-    "imdbUrl": "https://www.imdb.com/title/tt32558705/",
-    "forumcinemasUrl": "https://www.forumcinemas.lv/eng/event/304619/title/the_hunger_games_sunrise_on_the_reaping/",
-    "imdbRating": 7.3,
-    "omdbFetchedAt": "2026-12-31T04:00:24.537605676+02:00"
+    "genres": "Horror, Thriller",
+    "imdbId": "tt35514120",
+    "imdbUrl": "https://www.imdb.com/title/tt35514120/",
+    "forumcinemasUrl": "https://www.forumcinemas.lv/eng/event/304884/title/werwulf/",
+    "apolloKinoUrl": "https://www.apollokino.lv/eng/event/304218/werwulf?theatreAreaID=1011#section-shows",
+    "imdbRating": 7.6,
+    "omdbFetchedAt": "2026-12-31T04:00:33.372928151+02:00"
   },
   {
     "title": "The Angry Birds Movie 3",
@@ -59,63 +24,6 @@
     "omdbFetchedAt": "2026-12-31T04:00:24.932716795+02:00"
   },
   {
-    "title": "Asterix: The Kingdom of Nubia",
-    "omdbTitle": "Asterix: The Kingdom of Nubia",
-    "releaseYear": 2026,
-    "genres": "Animation",
-    "imdbId": "tt32243339",
-    "imdbUrl": "https://www.imdb.com/title/tt32243339/",
-    "forumcinemasUrl": "https://www.forumcinemas.lv/eng/event/304691/title/asterix_the_kingdom_of_nubia/",
-    "apolloKinoUrl": "https://www.apollokino.lv/eng/event/304119/asterix_the_kingdom_of_nubia?theatreAreaID=1011#section-shows",
-    "imdbRating": null,
-    "omdbFetchedAt": "2026-12-31T04:00:25.630652812+02:00"
-  },
-  {
-    "title": "Avengers: Doomsday",
-    "omdbTitle": "Avengers: Doomsday",
-    "releaseYear": 2026,
-    "genres": "Action, Adventure, Sci-Fi",
-    "imdbId": "tt21357150",
-    "imdbUrl": "https://www.imdb.com/title/tt21357150/",
-    "forumcinemasUrl": "https://www.forumcinemas.lv/eng/event/304696/title/avengers_doomsday/",
-    "apolloKinoUrl": "https://www.apollokino.lv/eng/event/304118/avengers_doomsday?theatreAreaID=1011#section-shows",
-    "imdbRating": 6.9,
-    "omdbFetchedAt": "2026-12-31T04:00:26.129626141+02:00"
-  },
-  {
-    "title": "Ulya",
-    "omdbTitle": "The Invite",
-    "releaseYear": 2026,
-    "genres": "Comedy, Drama, Romance",
-    "imdbId": "tt14173636",
-    "imdbUrl": "https://www.imdb.com/title/tt14173636/",
-    "forumcinemasUrl": "https://www.forumcinemas.lv/eng/event/304848/title/ulya/",
-    "imdbRating": 7.5,
-    "omdbFetchedAt": "2026-12-31T04:00:26.601542086+02:00"
-  },
-  {
-    "title": "Family Quiz",
-    "omdbTitle": "Camembert",
-    "releaseYear": 2026,
-    "genres": "Comedy",
-    "imdbId": "tt39314834",
-    "imdbUrl": "https://www.imdb.com/title/tt39314834/",
-    "forumcinemasUrl": "https://www.forumcinemas.lv/eng/event/305010/title/family_quiz/",
-    "imdbRating": null,
-    "omdbFetchedAt": "2026-12-31T04:00:27.021991064+02:00"
-  },
-  {
-    "title": "Club kid",
-    "omdbTitle": "Club Kid",
-    "releaseYear": 2026,
-    "genres": "Comedy, Drama",
-    "imdbId": "tt38058097",
-    "imdbUrl": "https://www.imdb.com/title/tt38058097/",
-    "forumcinemasUrl": "https://www.forumcinemas.lv/eng/event/304990/title/club_kid/",
-    "imdbRating": 8.1,
-    "omdbFetchedAt": "2026-12-31T04:00:27.378203026+02:00"
-  },
-  {
     "title": "Jumanji: Open World",
     "omdbTitle": "Jumanji: Open World",
     "releaseYear": 2026,
@@ -128,154 +36,15 @@
     "omdbFetchedAt": "2026-12-31T04:00:27.84286119+02:00"
   },
   {
-    "title": "Focker-in-Law",
-    "omdbTitle": "Focker In-Law",
+    "title": "Ulya",
+    "omdbTitle": "The Invite",
     "releaseYear": 2026,
-    "genres": "Comedy, Drama",
-    "imdbId": "tt34966140",
-    "imdbUrl": "https://www.imdb.com/title/tt34966140/",
-    "forumcinemasUrl": "https://www.forumcinemas.lv/eng/event/304693/title/focker-in-law/",
-    "apolloKinoUrl": "https://www.apollokino.lv/eng/event/304117/focker-in-law?theatreAreaID=1011#section-shows",
-    "imdbRating": 6.3,
-    "omdbFetchedAt": "2026-12-31T04:00:28.324340531+02:00"
-  },
-  {
-    "title": "The Cat in the Hat",
-    "omdbTitle": "The Cat in the Hat",
-    "releaseYear": 2026,
-    "genres": "Animation, Adventure, Comedy",
-    "imdbId": "tt2321555",
-    "imdbUrl": "https://www.imdb.com/title/tt2321555/",
-    "forumcinemasUrl": "https://www.forumcinemas.lv/eng/event/304689/title/the_cat_in_the_hat/",
-    "imdbRating": 6.5,
-    "omdbFetchedAt": "2026-12-31T04:00:28.725057302+02:00"
-  },
-  {
-    "title": "Jumprava - The Great Ignition",
-    "omdbTitle": "Jumprava: Lielais notikums",
-    "releaseYear": 2022,
-    "genres": "Biography",
-    "imdbId": "tt13093552",
-    "imdbUrl": "https://www.imdb.com/title/tt13093552/",
-    "forumcinemasUrl": "https://www.forumcinemas.lv/eng/event/303609/title/jumprava_-_the_great_ignition/",
-    "apolloKinoUrl": "https://www.apollokino.lv/eng/event/304330/jumprava_the_great_ignition?theatreAreaID=1011#section-shows",
-    "imdbRating": null,
-    "omdbFetchedAt": "2026-10-30T04:01:56.423069202+02:00"
-  },
-  {
-    "title": "Wicker",
-    "omdbTitle": "Wicker",
-    "releaseYear": 2026,
-    "genres": "Comedy, Drama, Fantasy",
-    "imdbId": "tt29611136",
-    "imdbUrl": "https://www.imdb.com/title/tt29611136/",
-    "forumcinemasUrl": "https://www.forumcinemas.lv/eng/event/304992/title/wicker/",
-    "apolloKinoUrl": "https://www.apollokino.lv/eng/event/304349/wicker?theatreAreaID=1011#section-shows",
-    "imdbRating": 7.4,
-    "omdbFetchedAt": "2026-12-31T04:00:29.461976746+02:00"
-  },
-  {
-    "title": "You Can See Everything",
-    "omdbTitle": "You Can See Everything",
-    "releaseYear": 2026,
-    "genres": "Documentary, Biography",
-    "imdbId": "tt45368240",
-    "imdbUrl": "https://www.imdb.com/title/tt45368240/",
-    "forumcinemasUrl": "https://www.forumcinemas.lv/eng/event/304993/title/you_can_see_everything/",
-    "apolloKinoUrl": "https://www.apollokino.lv/eng/event/304344/you_can_see_everything?theatreAreaID=1011#section-shows",
-    "imdbRating": 7.9,
-    "omdbFetchedAt": "2026-12-31T04:00:29.87873923+02:00"
-  },
-  {
-    "title": "Hexed",
-    "omdbTitle": "Hexed",
-    "releaseYear": 2026,
-    "genres": "Animation, Adventure, Comedy",
-    "imdbId": "tt38077943",
-    "imdbUrl": "https://www.imdb.com/title/tt38077943/",
-    "forumcinemasUrl": "https://www.forumcinemas.lv/eng/event/304979/title/hexed/",
-    "apolloKinoUrl": "https://www.apollokino.lv/eng/event/304334/hexed?theatreAreaID=1011#section-shows",
-    "imdbRating": null,
-    "omdbFetchedAt": "2026-12-31T04:00:30.307186351+02:00"
-  },
-  {
-    "title": "Paw Patrol: The Dino Movie",
-    "omdbTitle": "PAW Patrol: The Dino Movie",
-    "releaseYear": 2026,
-    "genres": "Animation, Action, Adventure",
-    "imdbId": "tt29356163",
-    "imdbUrl": "https://www.imdb.com/title/tt29356163/",
-    "forumcinemasUrl": "https://www.forumcinemas.lv/eng/event/304685/title/paw_patrol_the_dino_movie/",
-    "imdbRating": 6.1,
-    "omdbFetchedAt": "2026-12-31T04:00:31.071171199+02:00"
-  },
-  {
-    "title": "Christmas Huddle (1993)",
-    "omdbTitle": "Ziemassvetku jampadracis",
-    "releaseYear": 1993,
-    "genres": "Comedy, Drama, Family",
-    "imdbId": "tt0220869",
-    "imdbUrl": "https://www.imdb.com/title/tt0220869/",
-    "forumcinemasUrl": "https://www.forumcinemas.lv/eng/event/305008/title/christmas_huddle_1993/",
-    "imdbRating": 7.7,
-    "omdbFetchedAt": "2026-12-02T04:00:50.750851098+02:00"
-  },
-  {
-    "title": "Wild Horse Nine",
-    "omdbTitle": "Wild Horse Nine",
-    "releaseYear": 2026,
-    "genres": "Comedy, Crime, Drama",
-    "imdbId": "tt15799564",
-    "imdbUrl": "https://www.imdb.com/title/tt15799564/",
-    "forumcinemasUrl": "https://www.forumcinemas.lv/eng/event/304971/title/wild_horse_nine/",
-    "apolloKinoUrl": "https://www.apollokino.lv/eng/event/304336/wild_horse_nine?theatreAreaID=1011#section-shows",
-    "imdbRating": null,
-    "omdbFetchedAt": "2026-12-31T04:00:31.729700094+02:00"
-  },
-  {
-    "title": "I Play Rocky",
-    "omdbTitle": "I Play Rocky",
-    "releaseYear": 2026,
-    "genres": "Biography, Drama",
-    "imdbId": "tt11995650",
-    "imdbUrl": "https://www.imdb.com/title/tt11995650/",
-    "forumcinemasUrl": "https://www.forumcinemas.lv/eng/event/304976/title/i_play_rocky/",
-    "imdbRating": null,
-    "omdbFetchedAt": "2026-12-31T04:00:32.154556553+02:00"
-  },
-  {
-    "title": "Home Alone (1990)",
-    "omdbTitle": "Home Alone",
-    "releaseYear": 1990,
-    "genres": "Comedy, Family",
-    "imdbId": "tt0099785",
-    "imdbUrl": "https://www.imdb.com/title/tt0099785/",
-    "forumcinemasUrl": "https://www.forumcinemas.lv/eng/event/303540/title/home_alone_1990/",
-    "imdbRating": 7.8,
-    "omdbFetchedAt": "2026-11-26T04:00:45.014787996+02:00"
-  },
-  {
-    "title": "Gremlins (1984)",
-    "omdbTitle": "Gremlins",
-    "releaseYear": 1984,
-    "genres": "Fantasy, Horror",
-    "imdbId": "tt0087363",
-    "imdbUrl": "https://www.imdb.com/title/tt0087363/",
-    "forumcinemasUrl": "https://www.forumcinemas.lv/eng/event/302404/title/gremlins_1984/",
-    "imdbRating": 7.3,
-    "omdbFetchedAt": "2026-11-26T04:00:46.217648048+02:00"
-  },
-  {
-    "title": "Werwulf",
-    "omdbTitle": "Werwulf",
-    "releaseYear": 2026,
-    "genres": "Horror, Thriller",
-    "imdbId": "tt35514120",
-    "imdbUrl": "https://www.imdb.com/title/tt35514120/",
-    "forumcinemasUrl": "https://www.forumcinemas.lv/eng/event/304884/title/werwulf/",
-    "apolloKinoUrl": "https://www.apollokino.lv/eng/event/304218/werwulf?theatreAreaID=1011#section-shows",
-    "imdbRating": 7.6,
-    "omdbFetchedAt": "2026-12-31T04:00:33.372928151+02:00"
+    "genres": "Comedy, Drama, Romance",
+    "imdbId": "tt14173636",
+    "imdbUrl": "https://www.imdb.com/title/tt14173636/",
+    "forumcinemasUrl": "https://www.forumcinemas.lv/eng/event/304848/title/ulya/",
+    "imdbRating": 7.5,
+    "omdbFetchedAt": "2026-12-31T04:00:26.601542086+02:00"
   },
   {
     "title": "Curly Burly",
@@ -290,6 +59,54 @@
     "omdbFetchedAt": "2026-12-31T04:00:33.81842723+02:00"
   },
   {
+    "title": "Avengers: Doomsday",
+    "omdbTitle": "Avengers: Doomsday",
+    "releaseYear": 2026,
+    "genres": "Action, Adventure, Sci-Fi",
+    "imdbId": "tt21357150",
+    "imdbUrl": "https://www.imdb.com/title/tt21357150/",
+    "forumcinemasUrl": "https://www.forumcinemas.lv/eng/event/304696/title/avengers_doomsday/",
+    "apolloKinoUrl": "https://www.apollokino.lv/eng/event/304118/avengers_doomsday?theatreAreaID=1011#section-shows",
+    "imdbRating": 6.9,
+    "omdbFetchedAt": "2026-12-31T04:00:26.129626141+02:00"
+  },
+  {
+    "title": "Dune: Part Three",
+    "omdbTitle": "Dune: Part Three",
+    "releaseYear": 2026,
+    "genres": "Action, Adventure, Drama",
+    "imdbId": "tt31378509",
+    "imdbUrl": "https://www.imdb.com/title/tt31378509/",
+    "forumcinemasUrl": "https://www.forumcinemas.lv/eng/event/304692/title/dune_part_three/",
+    "apolloKinoUrl": "https://www.apollokino.lv/eng/event/304072/dune_part_three?theatreAreaID=1011#section-shows",
+    "imdbRating": 7.9,
+    "omdbFetchedAt": "2026-12-31T04:00:24.150092651+02:00"
+  },
+  {
+    "title": "Ebenezer",
+    "omdbTitle": "Ebenezer",
+    "releaseYear": 2026,
+    "genres": "Adventure, Comedy, Drama",
+    "imdbId": "tt38773219",
+    "imdbUrl": "https://www.imdb.com/title/tt38773219/",
+    "forumcinemasUrl": "https://www.forumcinemas.lv/eng/event/304970/title/ebenezer/",
+    "apolloKinoUrl": "https://www.apollokino.lv/eng/event/304207/ebenezer?theatreAreaID=1011#section-shows",
+    "imdbRating": 7.2,
+    "omdbFetchedAt": "2026-12-31T04:00:23.550363973+02:00"
+  },
+  {
+    "title": "Focker-in-Law",
+    "omdbTitle": "Focker In-Law",
+    "releaseYear": 2026,
+    "genres": "Comedy, Drama",
+    "imdbId": "tt34966140",
+    "imdbUrl": "https://www.imdb.com/title/tt34966140/",
+    "forumcinemasUrl": "https://www.forumcinemas.lv/eng/event/304693/title/focker-in-law/",
+    "apolloKinoUrl": "https://www.apollokino.lv/eng/event/304117/focker-in-law?theatreAreaID=1011#section-shows",
+    "imdbRating": 6.3,
+    "omdbFetchedAt": "2026-12-31T04:00:28.324340531+02:00"
+  },
+  {
     "title": "Eternal Return",
     "omdbTitle": "Eternal Return",
     "releaseYear": 2025,
@@ -300,6 +117,41 @@
     "apolloKinoUrl": "https://www.apollokino.lv/eng/event/304362/eternal_return?theatreAreaID=1011#section-shows",
     "imdbRating": null,
     "omdbFetchedAt": "2026-12-29T04:00:42.208993089+02:00"
+  },
+  {
+    "title": "The Hunger Games: Sunrise on the Reaping",
+    "omdbTitle": "The Hunger Games: Sunrise on the Reaping",
+    "releaseYear": 2026,
+    "genres": "Action, Adventure, Fantasy",
+    "imdbId": "tt32558705",
+    "imdbUrl": "https://www.imdb.com/title/tt32558705/",
+    "forumcinemasUrl": "https://www.forumcinemas.lv/eng/event/304619/title/the_hunger_games_sunrise_on_the_reaping/",
+    "imdbRating": 7.3,
+    "omdbFetchedAt": "2026-12-31T04:00:24.537605676+02:00"
+  },
+  {
+    "title": "Hexed",
+    "omdbTitle": "Hexed",
+    "releaseYear": 2026,
+    "genres": "Animation, Adventure, Comedy",
+    "imdbId": "tt38077943",
+    "imdbUrl": "https://www.imdb.com/title/tt38077943/",
+    "forumcinemasUrl": "https://www.forumcinemas.lv/eng/event/304979/title/hexed/",
+    "apolloKinoUrl": "https://www.apollokino.lv/eng/event/304334/hexed?theatreAreaID=1011#section-shows",
+    "imdbRating": null,
+    "omdbFetchedAt": "2026-12-31T04:00:30.307186351+02:00"
+  },
+  {
+    "title": "Jumprava - The Great Ignition",
+    "omdbTitle": "Jumprava: Lielais notikums",
+    "releaseYear": 2022,
+    "genres": "Biography",
+    "imdbId": "tt13093552",
+    "imdbUrl": "https://www.imdb.com/title/tt13093552/",
+    "forumcinemasUrl": "https://www.forumcinemas.lv/eng/event/303609/title/jumprava_-_the_great_ignition/",
+    "apolloKinoUrl": "https://www.apollokino.lv/eng/event/304330/jumprava_the_great_ignition?theatreAreaID=1011#section-shows",
+    "imdbRating": null,
+    "omdbFetchedAt": "2026-10-30T04:01:56.423069202+02:00"
   },
   {
     "title": "Cars (2006)",
@@ -324,6 +176,18 @@
     "omdbFetchedAt": "2026-11-26T04:00:45.68201688+02:00"
   },
   {
+    "title": "Wicker",
+    "omdbTitle": "Wicker",
+    "releaseYear": 2026,
+    "genres": "Comedy, Drama, Fantasy",
+    "imdbId": "tt29611136",
+    "imdbUrl": "https://www.imdb.com/title/tt29611136/",
+    "forumcinemasUrl": "https://www.forumcinemas.lv/eng/event/304992/title/wicker/",
+    "apolloKinoUrl": "https://www.apollokino.lv/eng/event/304349/wicker?theatreAreaID=1011#section-shows",
+    "imdbRating": 7.4,
+    "omdbFetchedAt": "2026-12-31T04:00:29.461976746+02:00"
+  },
+  {
     "title": "Villeneuve: Rise of a Champion",
     "omdbTitle": "Villeneuve: Rise of a Champion",
     "releaseYear": 2026,
@@ -333,6 +197,63 @@
     "forumcinemasUrl": "https://www.forumcinemas.lv/eng/event/305030/title/villeneuve_rise_of_a_champion/",
     "imdbRating": null,
     "omdbFetchedAt": "2026-12-31T04:00:35.26130099+02:00"
+  },
+  {
+    "title": "Club kid",
+    "omdbTitle": "Club Kid",
+    "releaseYear": 2026,
+    "genres": "Comedy, Drama",
+    "imdbId": "tt38058097",
+    "imdbUrl": "https://www.imdb.com/title/tt38058097/",
+    "forumcinemasUrl": "https://www.forumcinemas.lv/eng/event/304990/title/club_kid/",
+    "imdbRating": 8.1,
+    "omdbFetchedAt": "2026-12-31T04:00:27.378203026+02:00"
+  },
+  {
+    "title": "You Can See Everything",
+    "omdbTitle": "You Can See Everything",
+    "releaseYear": 2026,
+    "genres": "Documentary, Biography",
+    "imdbId": "tt45368240",
+    "imdbUrl": "https://www.imdb.com/title/tt45368240/",
+    "forumcinemasUrl": "https://www.forumcinemas.lv/eng/event/304993/title/you_can_see_everything/",
+    "apolloKinoUrl": "https://www.apollokino.lv/eng/event/304344/you_can_see_everything?theatreAreaID=1011#section-shows",
+    "imdbRating": 7.9,
+    "omdbFetchedAt": "2026-12-31T04:00:29.87873923+02:00"
+  },
+  {
+    "title": "I Play Rocky",
+    "omdbTitle": "I Play Rocky",
+    "releaseYear": 2026,
+    "genres": "Biography, Drama",
+    "imdbId": "tt11995650",
+    "imdbUrl": "https://www.imdb.com/title/tt11995650/",
+    "forumcinemasUrl": "https://www.forumcinemas.lv/eng/event/304976/title/i_play_rocky/",
+    "imdbRating": null,
+    "omdbFetchedAt": "2026-12-31T04:00:32.154556553+02:00"
+  },
+  {
+    "title": "Wild Horse Nine",
+    "omdbTitle": "Wild Horse Nine",
+    "releaseYear": 2026,
+    "genres": "Comedy, Crime, Drama",
+    "imdbId": "tt15799564",
+    "imdbUrl": "https://www.imdb.com/title/tt15799564/",
+    "forumcinemasUrl": "https://www.forumcinemas.lv/eng/event/304971/title/wild_horse_nine/",
+    "apolloKinoUrl": "https://www.apollokino.lv/eng/event/304336/wild_horse_nine?theatreAreaID=1011#section-shows",
+    "imdbRating": null,
+    "omdbFetchedAt": "2026-12-31T04:00:31.729700094+02:00"
+  },
+  {
+    "title": "Family Quiz",
+    "omdbTitle": "Camembert",
+    "releaseYear": 2026,
+    "genres": "Comedy",
+    "imdbId": "tt39314834",
+    "imdbUrl": "https://www.imdb.com/title/tt39314834/",
+    "forumcinemasUrl": "https://www.forumcinemas.lv/eng/event/305010/title/family_quiz/",
+    "imdbRating": null,
+    "omdbFetchedAt": "2026-12-31T04:00:27.021991064+02:00"
   },
   {
     "title": "Behemoth!",
@@ -368,6 +289,40 @@
     "omdbFetchedAt": "2026-11-26T04:00:47.428644243+02:00"
   },
   {
+    "title": "Paw Patrol: The Dino Movie",
+    "omdbTitle": "PAW Patrol: The Dino Movie",
+    "releaseYear": 2026,
+    "genres": "Animation, Action, Adventure",
+    "imdbId": "tt29356163",
+    "imdbUrl": "https://www.imdb.com/title/tt29356163/",
+    "forumcinemasUrl": "https://www.forumcinemas.lv/eng/event/304685/title/paw_patrol_the_dino_movie/",
+    "imdbRating": 6.1,
+    "omdbFetchedAt": "2026-12-31T04:00:31.071171199+02:00"
+  },
+  {
+    "title": "Santa's Workshop",
+    "omdbTitle": "Julenissens verksted",
+    "releaseYear": 2026,
+    "genres": "Animation, Comedy, Family",
+    "imdbId": "tt41475646",
+    "imdbUrl": "https://www.imdb.com/title/tt41475646/",
+    "forumcinemasUrl": "https://www.forumcinemas.lv/eng/event/304998/title/santas_workshop/",
+    "apolloKinoUrl": "https://www.apollokino.lv/eng/event/304345/santas_workshop?theatreAreaID=1011#section-shows",
+    "imdbRating": null,
+    "omdbFetchedAt": "2026-12-31T04:00:23.031560208+02:00"
+  },
+  {
+    "title": "Asterix: The Kingdom of Nubia",
+    "omdbTitle": "Asterix: The Kingdom of Nubia",
+    "releaseYear": 2026,
+    "genres": "Animation",
+    "imdbId": "tt32243339",
+    "imdbUrl": "https://www.imdb.com/title/tt32243339/",
+    "forumcinemasUrl": "https://www.forumcinemas.lv/eng/event/304691/title/asterix_the_kingdom_of_nubia/",
+    "imdbRating": null,
+    "omdbFetchedAt": "2026-12-31T04:00:25.630652812+02:00"
+  },
+  {
     "title": "Rally from Paris to the Pyramids",
     "omdbTitle": "Rally from Paris to the Pyramids",
     "releaseYear": 2025,
@@ -377,6 +332,17 @@
     "forumcinemasUrl": "https://www.forumcinemas.lv/eng/event/304977/title/rally_from_paris_to_the_pyramids/",
     "imdbRating": 6.6,
     "omdbFetchedAt": "2026-12-22T04:01:03.830960623+02:00"
+  },
+  {
+    "title": "The Cat in the Hat",
+    "omdbTitle": "The Cat in the Hat",
+    "releaseYear": 2026,
+    "genres": "Animation, Adventure, Comedy",
+    "imdbId": "tt2321555",
+    "imdbUrl": "https://www.imdb.com/title/tt2321555/",
+    "forumcinemasUrl": "https://www.forumcinemas.lv/eng/event/304689/title/the_cat_in_the_hat/",
+    "imdbRating": 6.5,
+    "omdbFetchedAt": "2026-12-31T04:00:28.725057302+02:00"
   },
   {
     "title": "Shaun the Sheep: The Beast of Mossy Bottom",
@@ -421,6 +387,17 @@
     "forumcinemasUrl": "https://www.forumcinemas.lv/eng/event/304667/title/toy_story_5/",
     "imdbRating": 7.4,
     "omdbFetchedAt": "2026-12-31T04:00:38.906423691+02:00"
+  },
+  {
+    "title": "Gremlins (1984)",
+    "omdbTitle": "Gremlins",
+    "releaseYear": 1984,
+    "genres": "Fantasy, Horror",
+    "imdbId": "tt0087363",
+    "imdbUrl": "https://www.imdb.com/title/tt0087363/",
+    "forumcinemasUrl": "https://www.forumcinemas.lv/eng/event/302404/title/gremlins_1984/",
+    "imdbRating": 7.3,
+    "omdbFetchedAt": "2026-11-26T04:00:46.217648048+02:00"
   },
   {
     "title": "Rose",
@@ -510,7 +487,7 @@
     "imdbUrl": "https://www.imdb.com/title/tt35935357/",
     "forumcinemasUrl": "https://www.forumcinemas.lv/eng/event/305006/title/the_beekeeper_2/",
     "imdbRating": null,
-    "omdbFetchedAt": "2026-12-19T04:00:45.950532475+02:00"
+    "omdbFetchedAt": "2027-01-01T04:00:38.547233447+02:00"
   },
   {
     "title": "Blade Runner: The Final Cut (1982)",
@@ -532,7 +509,7 @@
     "imdbUrl": "https://www.imdb.com/title/tt43754565/",
     "forumcinemasUrl": "https://www.forumcinemas.lv/eng/event/305003/title/exhibition_on_screen_renoir_and_love/",
     "imdbRating": null,
-    "omdbFetchedAt": "2026-11-21T04:00:51.181815007+02:00"
+    "omdbFetchedAt": "2027-01-01T04:00:39.089174579+02:00"
   },
   {
     "title": "Lācis, lauva un zars: I See Buildings Fall Like Lightning",
